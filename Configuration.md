@@ -55,7 +55,6 @@ Inside `Native`:
 This controls the language used by the **native recognizer**.
 
 ### Languages with built-in auto-download support
-
 VoiceCast currently has built-in automatic model mapping for the following language codes:
 
 * `en`
@@ -65,13 +64,15 @@ VoiceCast currently has built-in automatic model mapping for the following langu
 * `it`
 * `e-in` (Indian English)
 * `ru`
-* `pt`
-* `tr`
+* `pt` *(Doesn't work right now)*
+* `tr` *(Doesn't work right now)*
 * `vn`
 * `nl`
 * `ca`
 * `jp`
 * `ko`
+
+> I plan to add proper support for `pt` and `tr` in the future. If you are interested in using one of those languages right now, feel free to message me.
 
 If you use one of those language codes and keep:
 
