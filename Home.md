@@ -111,24 +111,6 @@ English is the default recommended starting point, but the system can be extende
 
 ---
 
-## Wiki sections
-
-### For Server Owners
-- [Installation](Installation)
-- [Native Setup](Native-Setup)
-- [Web Setup](Web-Setup)
-- [Configuration](Configuration)
-- [Troubleshooting](Troubleshooting)
-
-### For Modders
-- [Creating Castables](Creating-Castables)
-- [Asset Format Reference](Asset-Format-Reference)
-- [RootInteraction Integration](RootInteraction-Integration)
-- [Requirements and Item Consumption](Requirements-and-Item-Consumption)
-- [Examples](Examples)
-
----
-
 ## Design goals
 
 VoiceCast is built around a few simple ideas:
