@@ -149,5 +149,5 @@ If you run into bugs or unexpected behavior, please include:
 
 ## Next step
 
-If you are setting up VoiceCast for a server, start here: [Installation](Installation)  
+If you are setting up VoiceCast for a server, or it's your first time using VoiceCast, start here: [Installation](Installation)  
 If you are integrating VoiceCast into a mod, start here: [Creating Castables](Creating-Castables)
